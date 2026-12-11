@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Fashion Store</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <header class="header container">
+    <button class="burger" type="button" aria-label="Открыть меню"
+      data-menu-toggle aria-expanded="false" aria-controls="main-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="nav" id="main-menu" data-menu aria-label="Main navigation">
+      <a href="#">Home</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-toggle" type="button"
+          data-dropdown-toggle aria-expanded="false">
+          Collections
+        </button>
+        <div class="dropdown-menu" data-dropdown-menu hidden>
+          <a href="#collections" data-category-link="all">All collections</a>
+          <a href="#collections" data-category-link="man">Men</a>
+          <a href="#collections" data-category-link="woman">Women</a>
+        </div>
+      </div>
+      <a href="#products">New</a>
+    </nav>
+
+    <a href="#" class="logo">
+      <img src="images/Лого.png" alt="Logo">
+    </a>
+
+    <div class="header-icons">
+      <button aria-label="Favorites"><img src="images/избранное.png" alt="Favorites"></button>
+      <button aria-label="Cart"><img src="images/корзина.png" alt="Cart"></button>
+      <button type="button" aria-label="Profile" data-modal-open>
+        <img src="images/лк.png" alt="Profile">
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="search-section">
+      <div class="category-links">
+        <a href="#">MEN</a>
+        <a href="#">WOMEN</a>
+        <a href="#">KIDS</a>
+      </div>
+      <div class="search-bar">
+        <input type="text" placeholder="Search">
+        <span><img src="images/поиск.png"></span>
+      </div>
+    </section>
+
+    <section class="hero">
+      <div class="hero-info">
+        <div>
+          <h1>NEW<br>COLLECTION</h1>
+          <p class="subtitle">Summer<br>2024</p>
+        </div>
+        <div class="hero-controls">
+          <a href="#" class="btn-shop">Go To Shop <span>→</span></a>
+          <div class="slider-arrows">
+            <button>&lt;</button>
+            <button>&gt;</button>
+          </div>
+        </div>
+      </div>
+      <div class="hero-images">
+        <img src="images/новкол1.png" alt="Model sitting">
+        <img src="images/новкол2.png" alt="Model in black t-shirt">
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-header">
+        <h2>NEW<br>THIS WEEK</h2>
+        <a href="#" class="see-all">See All</a>
+      </div>
+
+      <div class="products-grid" data-product-slider>
+        <article class="product-card" data-product-slide>
+          <div class="product-img">
+            <img src="images/vneck.png" alt="Embroidered Seersucker Shirt">
+          </div>
+          <p class="product-cat">V-Neck T-Shirt</p>
+          <div class="product-bottom">
+            <h3>Embroidered Seersucker Shirt</h3>
+            <span>$99</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-product-slide>
+          <div class="product-img">
+            <img src="images/cotton.png" alt="Basic Slim Fit T-Shirt">
+          </div>
+          <p class="product-cat">Cotton T-Shirt</p>
+          <div class="product-bottom">
+            <h3>Basic Slim Fit T-Shirt</h3>
+            <span>$99</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-product-slide>
+          <div class="product-img">
+            <img src="images/henley.png" alt="Blurred Print T-Shirt">
+          </div>
+          <p class="product-cat">Henley T-Shirt</p>
+          <div class="product-bottom">
+            <h3>Blurred Print T-Shirt</h3>
+            <span>$99</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-product-slide>
+          <div class="product-img">
+            <img src="images/crewneck.png" alt="Full Sleeve Zipper">
+          </div>
+          <p class="product-cat">Crewneck T-Shirt</p>
+          <div class="product-bottom">
+            <h3>Full Sleeve Zipper</h3>
+            <span>$99</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="slider-arrows center product-slider-controls">
+        <button type="button" data-slider-prev aria-label="Предыдущие товары">←</button>
+        <button type="button" data-slider-next aria-label="Следующие товары">→</button>
+      </div>
+    </section>
+
+    <section class="collections-section" id="collections">
+      <h2>XIV<br>COLLECTIONS<br>23-24</h2>
+
+      <div class="filter-tabs">
+        <button class="active" type="button" data-filter="all" aria-pressed="true">(All)</button>
+        <button type="button" data-filter="man" aria-pressed="false">Man</button>
+        <button type="button" data-filter="woman" aria-pressed="false">Woman</button>
+      </div>
+
+      <div class="collections-grid">
+        <article class="product-card" data-category="man">
+          <div class="product-img">
+            <img src="images/men_cotton.png" alt="Basic Heavy Weight T-shirt">
+          </div>
+          <p class="product-cat">Cotton T-Shirt</p>
+          <div class="product-bottom">
+            <h3>Basic Heavy Weight T-shirt</h3>
+            <span>$199</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="woman">
+          <div class="product-img">
+            <img src="images/новкол1.png" alt="Soft Wash Straight Fit Jeans">
+          </div>
+          <p class="product-cat">Cotton Jeans</p>
+          <div class="product-bottom">
+            <h3>Soft Wash Straight Fit Jeans</h3>
+            <span>$199</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="man">
+          <div class="product-img">
+            <img src="images/men_tcotton.png" alt="Basic Heavy Weight T-shirt">
+          </div>
+          <p class="product-cat">Cotton T-Shirt</p>
+          <div class="product-bottom">
+            <h3>Basic Heavy Weight T-shirt</h3>
+            <span>$199</span>
+          </div>
+        </article>
+      </div>
+
+    <section class="about-section">
+      <h2>OUR APPROACH TO FASHION DESIGN</h2>
+      <p>at elegant vogue , we blend creativity with craftsmanship to create fashion that transcends trends and stands the test of time each design is meticulously crafted, ensuring the highest quality exquisite finish</p>
+    </section>
+
+    <section class="faq-section" data-accordion>
+      <h2>F&Q</h2>
+
+      <div class="faq-item">
+        <button class="faq-question" type="button" data-accordion-button aria-expanded="false">
+          <span>How long will it take to receive my order?</span>
+          <span class="faq-arrow">⌄</span>
+        </button>
+        <p class="faq-answer" data-accordion-content hidden>Standard delivery usually takes 3 to 5 business days. Express shipping options are available at checkout.</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" type="button" data-accordion-button aria-expanded="false">
+          <span>How can I track my order?</span>
+          <span class="faq-arrow">⌄</span>
+        </button>
+        <p class="faq-answer" data-accordion-content hidden>Once your order is shipped, you will receive an email with a tracking number and a link to follow your package.</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" type="button" data-accordion-button aria-expanded="false">
+          <span>Can I exchange an item for a different size?</span>
+          <span class="faq-arrow">⌄</span>
+        </button>
+        <p class="faq-answer" data-accordion-content hidden>Yes, we offer free size exchanges within 14 days of receiving your order, provided the item is unworn with tags attached.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-links">
+        <div>
+          <span class="footer-label">INFO</span>
+          <a href="#">PRICING</a>
+          <a href="#">ABOUT</a>
+          <a href="#">CONTACTS</a>
+        </div>
+        <div>
+          <span class="footer-label">LANGUAGES</span>
+          <a href="#">ENG</a>
+          <a href="#">ESP</a>
+          <a href="#">SVE</a>
+        </div>
+      </div>
+
+      <div class="footer-brand">
+        <span class="footer-label">TECHNOLOGIES</span>
+        <div class="brand-logo">
+          <img src="images/technologies.png" alt="Logo">
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <dialog class="registration-modal" data-modal aria-labelledby="registration-title">
+    <button class="modal-close" type="button" data-modal-close aria-label="Закрыть окно">×</button>
+    <h2 id="registration-title">Create an account</h2>
+    <p class="modal-description">Fill in the form to register.</p>
+    <form class="registration-form" data-registration-form novalidate>
+      <label>
+        Name
+        <input type="text" name="name" autocomplete="name" placeholder="Your name">
+        <span class="field-error" data-error-for="name"></span>
+      </label>
+      <label>
+        Email
+        <input type="email" name="email" autocomplete="email" placeholder="name@example.com">
+        <span class="field-error" data-error-for="email"></span>
+      </label>
+      <label>
+        Password
+        <input type="password" name="password" autocomplete="new-password" placeholder="At least 6 characters">
+        <span class="field-error" data-error-for="password"></span>
+      </label>
+      <button class="registration-submit" type="submit">Create account</button>
+      <p class="registration-message" data-registration-message aria-live="polite"></p>
+    </form>
+  </dialog>
+
+  <div class="cookie-notice" data-cookie-notice role="dialog" aria-label="Cookie notification" hidden>
+    <p>We use cookies to make the website work better;<br> By staying with us, you agree to this use.</p>
+    <button type="button" data-cookie-accept>Accept</button>
+  </div>
+
+</body>
+</html>
