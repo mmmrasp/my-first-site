@@ -226,26 +226,18 @@ function initModal() {
 }
 
 function initCookies() {
-  const notice = document.querySelector("[data-cookie-notice]");
-  const acceptButton = document.querySelector("[data-cookie-accept]");
+    const cookieNotice = document.querySelector("[data-cookie-notice]");
+    const cookieAccept = document.querySelector("[data-cookie-accept]");
 
-  if (!notice || !acceptButton) return;
+    if (!cookieNotice || !cookieAccept) return;
 
-  try {
-    if (localStorage.getItem("fashion-store-cookies-accepted") !== "true") {
-      notice.hidden = false;
-    }
-  } catch (error) {
-    notice.hidden = false;
-  }
-acceptButton.addEventListener("click", () => {
-    notice.hidden = true;
-    try {
-      localStorage.setItem("fashion-store-cookies-accepted", "true");
-    } catch (error) {
-      // Уведомление закрывается и без доступа к localStorage.
-    }
-  });
+    // Показываем уведомление при каждой загрузке страницы
+    cookieNotice.hidden = false;
+
+    // Скрываем уведомление после нажатия на кнопку
+    cookieAccept.addEventListener("click", () => {
+        cookieNotice.hidden = true;
+    });
 }
 
 initMenu();
